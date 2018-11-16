@@ -17,5 +17,5 @@ This new data to be displayed on the screen:
 - Stotele
 - Sukibimo lygis
 - Matomumas (jei < 500 m)
-- Dangos temperatura
+- Dangos temperatura (jei < 2 laipsniai)
 - Krituliu tipas (jei yra)
