@@ -11,3 +11,11 @@ These are just temp/draft notes for data analysis.
 
 "pavadinimas":"Lietus - silpni krituliai WMO","kodas":"KR007"
 "krituliu_tipas":"R\u016bkas"
+
+**Update**
+This new data to be displayed on the screen:
+- Stotele
+- Sukibimo lygis
+- Matomumas (jei < 500 m)
+- Dangos temperatura
+- Krituliu tipas (jei yra)
