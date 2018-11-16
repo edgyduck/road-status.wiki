@@ -8,7 +8,7 @@ Data to display:
     "direction": "positive",
     "trafficType": "heavy"
 
-"id": 641, "name": "IX fortas",		101.96 km	
+"id": 641, "name": "IX fortas",		101.96 km
 "id": 1804, "name": "Biruliškės", 	96.98 km
 "id": 1729, "name": "Biruliškės 1", 94.27 km
 "id": 1730, "name": "Neveronys",	85.43 km
