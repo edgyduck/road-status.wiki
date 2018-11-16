@@ -19,3 +19,4 @@ This new data to be displayed on the screen:
 - Matomumas (jei < 500 m)
 - Dangos temperatura (jei < 2 laipsniai)
 - Krituliu tipas (jei yra)
+- Kelio danga (jei ne sausa)
