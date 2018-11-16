@@ -1,12 +1,12 @@
 # Nice to have:
 - **Display traffic intensity live data: http://eismoinfo.lt/traffic-intensity-service**
 Data to display:
-    * "id": 1733,
-*     "name": "Kaišiadorys",
-*     "direction": "negative",
-*     "trafficType": "heavy"
-*     "direction": "positive",
-*     "trafficType": "heavy"
+1. "id": 1733,
+1. "name": "Kaišiadorys",
+1. "direction": "negative",
+1. "trafficType": "heavy"
+1. "direction": "positive",
+1. "trafficType": "heavy"
 
 * "id": 641, "name": "IX fortas",		101.96 km
 * "id": 1804, "name": "Biruliškės", 	96.98 km
